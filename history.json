@@ -412,5 +412,14 @@
     "duration_min": 21.74,
     "video_file": "podcast_ep46_20261129_130821.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "From 'Can You Hear Me?' to 'Am I Breaking Up?' - Mastering Tech Glitches with Grace & Wit",
+    "date": "2026-11-30T15:21:35.257027",
+    "duration_sec": 1318.87,
+    "duration_min": 21.98,
+    "video_file": "podcast_ep47_20261130_150620.mp4",
+    "platform": "None"
   }
 ]
