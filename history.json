@@ -421,5 +421,14 @@
     "duration_min": 21.98,
     "video_file": "podcast_ep47_20261130_150620.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "From 'I'm Not Sure' to 'On the Fence': Navigating Indecision with Flair",
+    "date": "2026-12-01T22:38:24.132889",
+    "duration_sec": 1195.78,
+    "duration_min": 19.93,
+    "video_file": "podcast_ep48_20261201_222759.mp4",
+    "platform": "None"
   }
 ]
