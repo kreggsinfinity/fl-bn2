@@ -430,5 +430,14 @@
     "duration_min": 19.93,
     "video_file": "podcast_ep48_20261201_222759.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "Weekend Adventures and Epic Fails",
+    "date": "2026-12-03T03:50:25.950303",
+    "duration_sec": 1275.6,
+    "duration_min": 21.26,
+    "video_file": "podcast_ep49_20261203_033633.mp4",
+    "platform": "None"
   }
 ]
