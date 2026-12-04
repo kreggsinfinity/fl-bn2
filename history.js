@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.26,
     "video_file": "podcast_ep49_20261203_033633.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "The Secret to Never Running Out of Words",
+    "date": "2026-12-04T05:24:01.240210",
+    "duration_sec": 1275.98,
+    "duration_min": 21.27,
+    "video_file": "podcast_ep50_20261204_050623.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
