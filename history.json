@@ -448,5 +448,14 @@
     "duration_min": 21.27,
     "video_file": "podcast_ep50_20261204_050623.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "From 'I'm Stuck' to 'Hitting a Wall': Navigating Creative Blocks & Problem-Solving Like a Pro",
+    "date": "2026-12-05T13:24:47.732974",
+    "duration_sec": 1279.92,
+    "duration_min": 21.33,
+    "video_file": "podcast_ep51_20261205_131016.mp4",
+    "platform": "None"
   }
 ]
