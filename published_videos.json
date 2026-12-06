@@ -457,5 +457,14 @@
     "duration_min": 21.33,
     "video_file": "podcast_ep51_20261205_131016.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "From 'I'm Tired' to 'Running on Fumes': Bantering About Burnout & Recharge",
+    "date": "2026-12-06T13:19:10.902434",
+    "duration_sec": 1313.42,
+    "duration_min": 21.89,
+    "video_file": "podcast_ep52_20261206_130751.mp4",
+    "platform": "None"
   }
 ]
