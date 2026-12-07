@@ -466,5 +466,14 @@
     "duration_min": 21.89,
     "video_file": "podcast_ep52_20261206_130751.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "From 'That's Obvious' to 'A No-Brainer': Mastering the Art of the Foregone Conclusion",
+    "date": "2026-12-07T15:12:10.754695",
+    "duration_sec": 1240.73,
+    "duration_min": 20.68,
+    "video_file": "podcast_ep53_20261207_145736.mp4",
+    "platform": "None"
   }
 ]
