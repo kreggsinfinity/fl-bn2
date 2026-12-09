@@ -485,6 +485,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.3,
     "video_file": "podcast_ep54_20261208_152350.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "From 'You're Wrong' to 'I See Your Point, BUT...': Navigating Disagreements with Diplomatic Banter",
+    "date": "2026-12-09T18:02:56.792433",
+    "duration_sec": 1308.31,
+    "duration_min": 21.81,
+    "video_file": "podcast_ep55_20261209_174636.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
