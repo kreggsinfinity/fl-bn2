@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.81,
     "video_file": "podcast_ep55_20261209_174636.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "From 'It's Okay' to 'That's a Vibe': Mastering Subtle Approval & Appreciation",
+    "date": "2026-12-10T19:41:01.772705",
+    "duration_sec": 1253.86,
+    "duration_min": 20.9,
+    "video_file": "podcast_ep56_20261210_192646.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
