@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.9,
     "video_file": "podcast_ep56_20261210_192646.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "From 'I'm Broke' to 'My Wallet's on a Diet': Bantering About Being Cash-Strapped",
+    "date": "2026-12-11T20:57:36.312025",
+    "duration_sec": 1285.41,
+    "duration_min": 21.42,
+    "video_file": "podcast_ep57_20261211_203906.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
