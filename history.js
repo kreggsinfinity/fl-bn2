@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.99,
     "video_file": "podcast_ep58_20261212_192624.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "From 'Just Hanging Out' to 'Soaking Up the Vibes': Elevating Casual Hangouts",
+    "date": "2026-12-13T19:15:07.491779",
+    "duration_sec": 1180.54,
+    "duration_min": 19.68,
+    "video_file": "podcast_ep59_20261213_185654.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
