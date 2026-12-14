@@ -530,6 +530,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.68,
     "video_file": "podcast_ep59_20261213_185654.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 60,
+    "topic": "From 'Just a Little' to 'A Smidgen': Mastering the Art of Understated Quantities",
+    "date": "2026-12-14T20:53:06.027820",
+    "duration_sec": 1268.02,
+    "duration_min": 21.13,
+    "video_file": "podcast_ep60_20261214_203801.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
