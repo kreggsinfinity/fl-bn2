@@ -539,6 +539,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.13,
     "video_file": "podcast_ep60_20261214_203801.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "From 'Good Job' to 'Nailed It!': Mastering High-Five Vocabulary",
+    "date": "2026-12-16T00:27:09.935417",
+    "duration_sec": 1311.89,
+    "duration_min": 21.86,
+    "video_file": "podcast_ep61_20261216_000939.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
