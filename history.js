@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.86,
     "video_file": "podcast_ep61_20261216_000939.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "From 'I'm Annoyed' to 'My Pet Peeve Alert!': Mastering Polite (and Not-So-Polite) Gripes",
+    "date": "2026-12-16T15:29:35.741749",
+    "duration_sec": 1320.62,
+    "duration_min": 22.01,
+    "video_file": "podcast_ep62_20261216_151452.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
