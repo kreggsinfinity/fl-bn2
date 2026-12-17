@@ -557,6 +557,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.01,
     "video_file": "podcast_ep62_20261216_151452.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "From 'I'm Listening' to 'Spill the Tea': Mastering Engaged Conversation & Juicy Gossip",
+    "date": "2026-12-17T11:07:12.703791",
+    "duration_sec": 1263.34,
+    "duration_min": 21.06,
+    "video_file": "podcast_ep63_20261217_105225.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
