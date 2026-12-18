@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.06,
     "video_file": "podcast_ep63_20261217_105225.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "From 'I'm Free' to 'My Schedule's Wide Open': Bantering About Availability & Spontaneity",
+    "date": "2026-12-18T10:40:14.917644",
+    "duration_sec": 1199.04,
+    "duration_min": 19.98,
+    "video_file": "podcast_ep64_20261218_102621.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
