@@ -575,6 +575,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.98,
     "video_file": "podcast_ep64_20261218_102621.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "From 'I'm Bored' to 'This is a Vibe Killer': Bantering About Dull Moments & Finding Spark",
+    "date": "2026-12-19T10:09:42.038487",
+    "duration_sec": 1205.3,
+    "duration_min": 20.09,
+    "video_file": "podcast_ep65_20261219_095641.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
