@@ -584,6 +584,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.09,
     "video_file": "podcast_ep65_20261219_095641.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "Coffee Culture Debates",
+    "date": "2026-12-20T10:13:47.744746",
+    "duration_sec": 1268.04,
+    "duration_min": 21.13,
+    "video_file": "podcast_ep66_20261220_100002.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
