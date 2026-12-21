@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.13,
     "video_file": "podcast_ep66_20261220_100002.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "From 'I'm Sick' to 'Under the Weather': Bantering About Ailments & Recovery",
+    "date": "2026-12-21T11:53:11.093788",
+    "duration_sec": 1204.85,
+    "duration_min": 20.08,
+    "video_file": "podcast_ep67_20261221_113952.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
