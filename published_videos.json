@@ -610,5 +610,14 @@
     "duration_min": 19.92,
     "video_file": "podcast_ep68_20261222_111450.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "From 'Let's Chat' to 'Let's Spill the Tea': Mastering Casual Conversation & Juicy Gossip",
+    "date": "2026-12-23T11:32:52.714491",
+    "duration_sec": 1232.3,
+    "duration_min": 20.54,
+    "video_file": "podcast_ep69_20261223_111922.mp4",
+    "platform": "None"
   }
 ]
