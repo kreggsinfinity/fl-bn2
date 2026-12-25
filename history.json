@@ -628,5 +628,14 @@
     "duration_min": 21.41,
     "video_file": "podcast_ep70_20261224_111753.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "From 'I'm Stressed' to 'Swamped and Sentient': Bantering About Overwhelm with Humour",
+    "date": "2026-12-25T11:44:08.591673",
+    "duration_sec": 1291.75,
+    "duration_min": 21.53,
+    "video_file": "podcast_ep71_20261225_112545.mp4",
+    "platform": "None"
   }
 ]
