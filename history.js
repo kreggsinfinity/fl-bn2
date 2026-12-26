@@ -638,6 +638,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.53,
     "video_file": "podcast_ep71_20261225_112545.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "Foodie Confessions & Kitchen Disasters",
+    "date": "2026-12-26T11:08:29.899537",
+    "duration_sec": 1265.95,
+    "duration_min": 21.1,
+    "video_file": "podcast_ep72_20261226_105318.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
