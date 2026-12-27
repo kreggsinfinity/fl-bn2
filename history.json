@@ -646,5 +646,14 @@
     "duration_min": 21.1,
     "video_file": "podcast_ep72_20261226_105318.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "From 'I'm Bored' to 'This Vibe is a Bit Flat': Elevating Your Vocabulary for Mundane Moments",
+    "date": "2026-12-27T11:15:46.226381",
+    "duration_sec": 1213.7,
+    "duration_min": 20.23,
+    "video_file": "podcast_ep73_20261227_110155.mp4",
+    "platform": "None"
   }
 ]
