@@ -656,6 +656,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.23,
     "video_file": "podcast_ep73_20261227_110155.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 74,
+    "topic": "From 'I'm Annoyed' to 'This is Giving Me the Ick': Decoding Modern Pet Peeves & Dislikes",
+    "date": "2026-12-28T13:09:41.584398",
+    "duration_sec": 1239.31,
+    "duration_min": 20.66,
+    "video_file": "podcast_ep74_20261228_125600.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
