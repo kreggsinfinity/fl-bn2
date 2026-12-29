@@ -665,6 +665,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.66,
     "video_file": "podcast_ep74_20261228_125600.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "From 'That's Cool' to 'That Slaps': Unpacking Modern Approval & Genuine Enthusiasm",
+    "date": "2026-12-29T12:27:39.078696",
+    "duration_sec": 1341.02,
+    "duration_min": 22.35,
+    "video_file": "podcast_ep75_20261229_121242.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
