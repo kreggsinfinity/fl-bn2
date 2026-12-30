@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.35,
     "video_file": "podcast_ep75_20261229_121242.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "From 'I'm So Happy' to 'On Cloud Nine': Expressing Pure Joy & Euphoria",
+    "date": "2026-12-30T11:55:46.755802",
+    "duration_sec": 1319.71,
+    "duration_min": 22.0,
+    "video_file": "podcast_ep76_20261230_114127.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
