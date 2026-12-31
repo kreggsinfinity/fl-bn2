@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.0,
     "video_file": "podcast_ep76_20261230_114127.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "From 'It's Late' to 'Burning the Midnight Oil': Bantering About Late Nights & Early Mornings",
+    "date": "2026-12-31T12:19:56.277794",
+    "duration_sec": 1319.47,
+    "duration_min": 21.99,
+    "video_file": "podcast_ep77_20261231_120332.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
