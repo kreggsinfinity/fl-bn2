@@ -691,5 +691,14 @@
     "duration_min": 21.99,
     "video_file": "podcast_ep77_20261231_120332.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 78,
+    "topic": "From 'I'm Busy' to 'Swamped and Juggling': Mastering the Art of the Overwhelmed but Coping",
+    "date": "2027-01-01T12:44:04.468811",
+    "duration_sec": 1318.56,
+    "duration_min": 21.98,
+    "video_file": "podcast_ep78_20270101_122612.mp4",
+    "platform": "None"
   }
 ]
