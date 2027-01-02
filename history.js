@@ -701,6 +701,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.98,
     "video_file": "podcast_ep78_20270101_122612.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 79,
+    "topic": "From 'I'm Stressed' to 'My Brain's on Fire': Mastering the Art of Feeling Overwhelmed",
+    "date": "2027-01-02T11:27:50.866443",
+    "duration_sec": 1195.03,
+    "duration_min": 19.92,
+    "video_file": "podcast_ep79_20270102_111450.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
